@@ -1,6 +1,6 @@
 import java.util.Random;
 import java.util.Scanner;
-public class GuessGame{
+public class GuessGameLevel1{
 public static void main(String[] args){
 Random random = new Random();
 Scanner sc = new Scanner(System.in);
@@ -16,7 +16,7 @@ System.out.println("Too high!");
 System.out.println("Too low!");
 }
 else{
-System.out.println("🎉 Correct! You Won!");
+System.out.println("*** Correct! You Won! ***");
 }
 }
 sc.close();
